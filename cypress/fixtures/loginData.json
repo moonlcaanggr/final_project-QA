@@ -1,0 +1,23 @@
+
+{
+  "validUser": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+
+  "invalidUser": {
+    "username": "userxyz",
+    "password": "admin123"
+  },
+
+  "wrongPassword": {
+    "username": "Admin",
+    "password": "wrong123"
+  },
+
+  "caseSensitivePassword": {
+    "username": "Admin",
+    "password": "ADMIN123"
+  }
+}
+

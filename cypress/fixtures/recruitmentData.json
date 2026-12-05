@@ -1,0 +1,20 @@
+
+{
+  "login": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "vacancy": {
+    "name": "QA Tester",
+    "jobTitle": "QA Engineer",
+    "hiringManager": "John"
+  },
+  "candidate": {
+    "firstName": "Monic",
+    "lastName": "Anggre",
+    "fullName": "Monic Anggre",
+    "searchName": "Monic",
+    "email": "moniqa@test.com",
+    "vacancy": "QA Tester"
+  }
+}
