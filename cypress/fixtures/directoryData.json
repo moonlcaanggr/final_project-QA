@@ -1,0 +1,9 @@
+
+{
+  "employee": {
+    "validName": "Peter",
+    "invalidName": "monic"
+  },
+  "jobTitle": "QA Engineer",
+  "location": "Texas R&D"
+}
